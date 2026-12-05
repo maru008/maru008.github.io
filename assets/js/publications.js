@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     names.forEach((name, index) => {
       if (index > 0) element.append(document.createTextNode(", "));
       const author = document.createElement("span");
-      author.textContent = name;
+      author.textContent = language === "ja" && name.trim().toLowerCase() === "naoki yoshimaru" ? "吉丸 直希" : name;
       if (isMyName(name)) author.className = "my-name";
       element.append(author);
     });
