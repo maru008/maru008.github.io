@@ -78,10 +78,10 @@
     return documents.filter((document) => (document?.type || document?.insert?.type) === type && visible(document));
   }
 
-  function dateLabel(value) {
-    if (!value || value === "9999") return value === "9999" ? t("Present", "現在") : "";
+  function dateLabel(value, preferred = language) {
+    if (!value || value === "9999") return value === "9999" ? (preferred === "ja" ? "現在" : "Present") : "";
     const parts = String(value).split("-");
-    if (language === "ja") {
+    if (preferred === "ja") {
       if (parts.length === 1) return `${parts[0]}年`;
       if (parts.length === 2) return `${parts[0]}年${Number(parts[1])}月`;
       return `${parts[0]}年${Number(parts[1])}月${Number(parts[2])}日`;
