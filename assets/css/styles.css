@@ -354,3 +354,14 @@ html[lang="ja"] .achievement-list strong + .achievement-source::before {
     padding-left: 0;
   }
 }
+
+.project { padding-block: 1rem; border-top: 1px solid #dce2e8; }
+.project h3 { color: #004080; margin-block: 0 0.5rem; }
+.project p { max-width: 78ch; }
+.project figure { margin: 1.2rem 0; }
+.project img { display: block; max-width: 100%; max-height: 350px; width: auto; height: auto; }
+.project figcaption, .project small { color: #526170; }
+.project figcaption { margin-top: .5rem; font-size: .88rem; }
+.project h4 { margin-bottom: .25rem; }
+.project .achievement-list { margin-top: .25rem; }
+.project a { color: #004080; }

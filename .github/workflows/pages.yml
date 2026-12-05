@@ -35,7 +35,7 @@ jobs:
       - name: Assemble public site only
         run: |
           mkdir -p _site/data
-          cp index.html publications.html CNAME _site/
+          cp index.html projects.html publications.html CNAME _site/
           cp -R assets _site/assets
           cp -R data/public _site/data/public
           touch _site/.nojekyll

@@ -72,7 +72,10 @@ def public_documents(documents: list[dict[str, Any]]) -> list[dict[str, Any]]:
             public_merge = merge
         else:
             continue
-        result.append({"type": record_type, "merge": public_merge})
+        record = {"type": record_type, "merge": public_merge}
+        if record_type in {"published_papers", "presentations"} and insert.get("id"):
+            record["id"] = str(insert["id"])
+        result.append(record)
     return result
 
 

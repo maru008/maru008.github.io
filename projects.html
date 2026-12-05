@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects - Naoki Yoshimaru</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20260914-8">
+</head>
+<body class="publications-page">
+  <header>
+    <div class="language-switcher" role="group" aria-label="Language">
+      <button type="button" data-language="en">English</button>
+      <button type="button" data-language="ja">日本語</button>
+    </div>
+    <h1>Naoki Yoshimaru</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="publications.html">Publications</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+<section>
+<h2 data-ja="研究プロジェクト" data-en="Research Projects">Research Projects</h2>
+<article class="project" id="ingredient-embeddings">
+<h3 data-ja="食材分散表現" data-en="Ingredient embeddings">Ingredient embeddings</h3>
+<p data-ja="食材の特徴を、レシピの中で一緒に使われる食材と、その食材に含まれる化合物の両方から捉える研究です。食材と化合物を結ぶグラフに、分子の部分構造から学習した特徴を組み込み、食材をベクトルで表現しました。この表現が食材の分類にどう役立つかを検証しています。" data-en="Which ingredients are used together, and which compounds do they contain? This project brings these two perspectives together. We learned vector representations from an ingredient–compound graph and molecular substructures, then evaluated how well they distinguish ingredient categories.">Which ingredients are used together, and which compounds do they contain? This project brings these two perspectives together. We learned vector representations from an ingredient–compound graph and molecular substructures, then evaluated how well they distinguish ingredient categories.</p>
+<figure>
+<a href="assets/projects/ingredient-embeddings.png">
+<img src="assets/projects/ingredient-embeddings.png" alt="食材・化合物グラフと分子の部分構造を組み合わせる手法（日本データベース学会和文論文誌、図4）" lang="ja">
+</a>
+<figcaption>
+<span data-ja="食材・化合物グラフと分子の部分構造を組み合わせる手法（日本データベース学会和文論文誌、図4）" data-en="Combining graph and molecular features (DBSJ Japanese Journal, Fig. 4)">Combining graph and molecular features (DBSJ Japanese Journal, Fig. 4)</span> · <a href="https://dbsj.org/wp-content/uploads/2023/12/DBSJ_22_2_yoshimaru.pdf#page=3">
+<span data-ja="出典PDF" data-en="Source PDF">Source PDF</span>
+</a>
+</figcaption>
+</figure>
+<h4 data-ja="関連業績" data-en="Related publications">Related publications</h4>
+<ul class="achievement-list" data-related="45836467 45836456 54263659 45835102 45777577 45838337 45838329 45838313 45838293"></ul>
+</article>
+<article class="project" id="ingredient-matching">
+<h3 data-ja="食材突合研究" data-en="Ingredient matching">Ingredient matching</h3>
+<p data-ja="投稿レシピの栄養価を計算するには、材料欄に書かれた食材が食品成分表のどの食品に当たるかを特定する必要があります。呼び名や表記の違いによって突合に失敗する例を分析し、食品の分類や生物種の近さを学習に取り入れて、材料名から対応する食品番号を探す手法を研究しています。" data-en="To estimate nutrients from a recipe, we first need to identify which food composition table entry each ingredient refers to. We studied errors caused by differences in naming and developed a matching method that uses food categories and biological relatedness to retrieve candidate food codes.">To estimate nutrients from a recipe, we first need to identify which food composition table entry each ingredient refers to. We studied errors caused by differences in naming and developed a matching method that uses food categories and biological relatedness to retrieve candidate food codes.</p>
+<figure>
+<a href="assets/projects/ingredient-matching.png">
+<img src="assets/projects/ingredient-matching.png" alt="レシピの材料欄と食品成分表の対応（IDRユーザフォーラム2024 発表資料）" lang="ja">
+</a>
+<figcaption>
+<span data-ja="レシピの材料欄と食品成分表の対応（IDRユーザフォーラム2024 発表資料）" data-en="Linking recipe ingredients to food composition table entries (IDR User Forum 2024)">Linking recipe ingredients to food composition table entries (IDR User Forum 2024)</span> · <a href="https://www.nii.ac.jp/dsc/idr/userforum/startup/IDR-UF2024_S07.pdf">
+<span data-ja="出典PDF" data-en="Source PDF">Source PDF</span>
+</a>
+</figcaption>
+</figure>
+<h4 data-ja="関連業績" data-en="Related publications">Related publications</h4>
+<ul class="achievement-list" data-related="53642421 53593263 53593250 52571492 49988530"></ul>
+</article>
+<article class="project" id="nutrition-prediction">
+<h3 data-ja="栄養価予測" data-en="Predicting the nutritional value of recipes">Predicting the nutritional value of recipes</h3>
+<p data-ja="一皿に含まれる栄養価を、レシピからどこまで予測できるかを調べています。レシピに使う食材と、食材に含まれる化合物をつないだグラフ「RICGraph」を構築し、調理手順から取り出した情報も組み合わせました。たんぱく質、脂質、飽和脂肪酸、糖質、ナトリウム、エネルギーの6項目について、レシピごとの推定値を評価しました。" data-en="How much can a recipe tell us about the nutritional value of a dish? RICGraph links recipes to their ingredients and ingredients to their compounds, and incorporates information extracted from cooking instructions. We evaluated recipe-level estimates for protein, fat, saturated fat, carbohydrates, sodium, and energy.">How much can a recipe tell us about the nutritional value of a dish? RICGraph links recipes to their ingredients and ingredients to their compounds, and incorporates information extracted from cooking instructions. We evaluated recipe-level estimates for protein, fat, saturated fat, carbohydrates, sodium, and energy.</p>
+<figure>
+<a href="assets/projects/nutrition-prediction.png"><img src="assets/projects/nutrition-prediction.png" alt="レシピの材料と調理手順をもとにRICGraphで栄養価を推定する流れ" lang="ja"></a>
+<figcaption><span data-ja="レシピから栄養価を推定する手法の概要（DEIM 2025、図1）" data-en="From recipe text to nutrient estimates (DEIM 2025, Fig. 1)">From recipe text to nutrient estimates (DEIM 2025, Fig. 1)</span> · <a href="https://pub.confit.atlas.jp/ja/event/deim2025/presentation/7K-02" data-ja="論文・発表情報" data-en="Paper and presentation">Paper and presentation</a></figcaption>
+</figure>
+<h4 data-ja="関連業績" data-en="Related publications">Related publications</h4>
+<ul class="achievement-list" data-related="49568931 49970959"></ul>
+</article>
+</section>
+</main>
+
+  <footer>
+    <p>&copy; <span data-current-year>2026</span> Naoki Yoshimaru</p>
+  </footer>
+  <script src="assets/js/researchmap.js?v=20260914-8"></script>
+  <script src="assets/js/achievement-items.js"></script>
+  <script>document.title = window.ResearchmapData.t("Projects — Naoki Yoshimaru", "研究プロジェクト — 吉丸直希");</script>
+  <script src="assets/js/projects.js"></script>
+</body>
+</html>
